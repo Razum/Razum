@@ -20,11 +20,11 @@ Full-stack engineer focused on AI products: agent platforms, client portals, Saa
 
 NDA - AI products platform:
 
-- Modular platform for building and configuring AI agents
-- Client portal with real-time analytics for non-technical users
-- Rapid agent creation with white-label support, 150+ qualified leads
-- Embeddable agent builder for external websites
-- Architecture, technical direction, direct client work
+- Built a modular platform for creating and configuring AI agents
+- Built a client portal with real-time analytics for non-technical users
+- Shipped rapid agent creation with white-label support, which generated 150+ qualified leads
+- Built an embeddable agent builder that customers can add to their own websites
+- Owned architecture and technical direction, and worked directly with clients
 
 ---
 
